@@ -1,0 +1,72 @@
+"use client"
+
+import { Navigation } from "@/components/navigation"
+import { Hero } from "@/components/hero"
+import { Footer } from "@/components/footer"
+import { CursorGlow } from "@/components/animations/cursor-glow"
+import { FadeIn } from "@/components/animations/fade-in"
+import { Magnetic } from "@/components/animations/magnetic"
+import Link from "next/link"
+import { ArrowRight } from "lucide-react"
+
+function QuickLinks() {
+  const links = [
+    {
+      title: "Projects",
+      description: "View my selected work and open-source contributions",
+      href: "/projects",
+    },
+    {
+      title: "Skills",
+      description: "Technologies I use and my professional experience",
+      href: "/skills",
+    },
+  ]
+
+  return (
+    <section className="mx-auto max-w-4xl px-6 pb-24">
+      <FadeIn>
+        <h2 className="mb-8 text-sm font-mono text-muted-foreground tracking-wider uppercase">
+          Explore
+        </h2>
+      </FadeIn>
+      <div className="grid gap-4 sm:grid-cols-2">
+        {links.map((link, i) => (
+          <FadeIn key={link.title} delay={0.1 + i * 0.1}>
+            <Magnetic strength={0.05}>
+              <Link
+                href={link.href}
+                className="group flex items-center justify-between rounded-xl border border-border bg-card p-6 transition-all hover:border-primary/30 hover:bg-card/80"
+              >
+                <div>
+                  <h3 className="text-lg font-semibold text-foreground">
+                    {link.title}
+                  </h3>
+                  <p className="mt-1 text-sm text-muted-foreground">
+                    {link.description}
+                  </p>
+                </div>
+                <ArrowRight
+                  size={18}
+                  className="shrink-0 text-muted-foreground transition-all group-hover:translate-x-1 group-hover:text-primary"
+                />
+              </Link>
+            </Magnetic>
+          </FadeIn>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+export default function Home() {
+  return (
+    <div className="min-h-screen bg-background">
+      <CursorGlow />
+      <Navigation />
+      <Hero />
+      <QuickLinks />
+      <Footer />
+    </div>
+  )
+}
