@@ -11,13 +11,13 @@ import { ProjectCard, type Project } from "@/components/project-card"
 
 const projects: Project[] = [
   {
-    title: "Project Alpha",
+    title: "Chess",
     description:
-      "A full-stack web application built with modern technologies. Features real-time collaboration, authentication, and a polished interface designed for productivity.",
-    tags: ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL"],
+      "A fully functional chess game built in C++ using OOP and design patterns. Features board customization, X11 graphics, and computer opponents that use real chess strategies.",
+    tags: ["C++", "X11", "Design Patterns", "Game Development"],
     liveUrl: "#",
-    repoUrl: "#",
-    year: "2026",
+    repoUrl: "https://github.com/PronabSarker06/chess",
+    year: "2025",
   },
   {
     title: "Project Beta",
@@ -103,7 +103,7 @@ export default function ProjectsPage() {
         {/* More coming */}
         <FadeIn delay={0.3} className="mt-16 text-center">
           <p className="text-sm font-mono text-muted-foreground/60 tracking-wide">
-            More projects coming soon
+            More projects coming soon!
           </p>
         </FadeIn>
       </main>
