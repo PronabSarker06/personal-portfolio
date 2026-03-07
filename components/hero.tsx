@@ -74,7 +74,7 @@ export function Hero() {
         {/* Social links */}
         <FadeIn delay={1.1} className="mt-10 flex items-center gap-4">
           {[
-            { icon: Github, href: "github.com/PronabSarker06", label: "GitHub" },
+            { icon: Github, href: "https://github.com/PronabSarker06", label: "GitHub" },
             { icon: Linkedin, href: "https://www.linkedin.com/in/psarker06/", label: "LinkedIn" },
             { icon: Mail, href: "mailto:pronabsarker06@gmail.com", label: "Email" },
           ].map((social) => (
