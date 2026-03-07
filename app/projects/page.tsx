@@ -15,7 +15,6 @@ const projects: Project[] = [
     description:
       "A fully functional chess game built in C++ using OOP and design patterns. Features board customization, X11 graphics, and computer opponents that use real chess strategies.",
     tags: ["C++", "X11", "Design Patterns", "Game Development"],
-    liveUrl: "#",
     repoUrl: "https://github.com/PronabSarker06/chess",
     year: "2025",
   },
@@ -32,7 +31,6 @@ const projects: Project[] = [
     description:
       "A mobile-first progressive web app for tracking habits and goals. Includes data visualization, offline support, and push notifications.",
     tags: ["React", "PWA", "Chart.js", "Service Workers"],
-    liveUrl: "#",
     repoUrl: "#",
     year: "2025",
   },
@@ -49,7 +47,7 @@ const projects: Project[] = [
     description:
       "An AI-powered search engine for internal documentation. Uses embeddings and semantic search to surface relevant results instantly.",
     tags: ["Python", "FastAPI", "OpenAI", "Vector DB"],
-    liveUrl: "#",
+    repoUrl: "#",
     year: "2024",
   },
   {
@@ -57,7 +55,6 @@ const projects: Project[] = [
     description:
       "A real-time dashboard for monitoring infrastructure metrics. Features WebSocket connections, custom alerting, and exportable reports.",
     tags: ["Next.js", "WebSocket", "D3.js", "Redis"],
-    liveUrl: "#",
     repoUrl: "#",
     year: "2024",
   },
