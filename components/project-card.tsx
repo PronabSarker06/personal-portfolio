@@ -1,14 +1,13 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { ExternalLink, Github } from "lucide-react"
+import { Github } from "lucide-react"
 import Link from "next/link"
 
 export interface Project {
   title: string
   description: string
   tags: string[]
-  liveUrl?: string
   repoUrl?: string
   year: string
 }
@@ -46,15 +45,7 @@ export function ProjectCard({ project }: { project: Project }) {
                 <Github size={16} />
               </Link>
             )}
-            {project.liveUrl && (
-              <Link
-                href={project.liveUrl}
-                aria-label={`View ${project.title} live`}
-                className="flex h-9 w-9 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-secondary hover:text-primary"
-              >
-                <ExternalLink size={16} />
-              </Link>
-            )}
+
           </div>
         </div>
 
