@@ -40,7 +40,7 @@ export function Hero() {
               <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
             </span>
             <span className="text-sm font-mono text-muted-foreground tracking-wide">
-              Available for work
+              Available for work starting Fall 2026
             </span>
           </div>
         </FadeIn>
@@ -51,7 +51,7 @@ export function Hero() {
           className="text-5xl font-bold tracking-tight text-foreground sm:text-7xl lg:text-8xl"
           delay={0.3}
         >
-          Your Name
+          Pronab Sarker
         </TextReveal>
 
         {/* Title */}
@@ -74,9 +74,9 @@ export function Hero() {
         {/* Social links */}
         <FadeIn delay={1.1} className="mt-10 flex items-center gap-4">
           {[
-            { icon: Github, href: "#", label: "GitHub" },
-            { icon: Linkedin, href: "#", label: "LinkedIn" },
-            { icon: Mail, href: "#", label: "Email" },
+            { icon: Github, href: "github.com/PronabSarker06", label: "GitHub" },
+            { icon: Linkedin, href: "https://www.linkedin.com/in/psarker06/", label: "LinkedIn" },
+            { icon: Mail, href: "mailto:pronabsarker06@gmail.com", label: "Email" },
           ].map((social) => (
             <Magnetic key={social.label} strength={0.2}>
               <Link
