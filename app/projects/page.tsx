@@ -21,7 +21,7 @@ const projects: Project[] = [
   {
     title: "StudyBuddy",
     description:
-      "A study app that uses AI to generate quizzes and flashcards from your material, while tracking attention and hydration through face and hand landmarking. Includes a built-in timer to structure your sessions and maximize productivity.",
+      "A study app that uses AI to generate quizzes and flashcards from your material, while tracking attention and hydration through face and hand landmarking.",
     tags: ["Python", "Productivity", "AI", "MediaPipe"],
     repoUrl: "https://github.com/PronabSarker06/study-buddy",
     year: "2025",
@@ -29,8 +29,8 @@ const projects: Project[] = [
   {
     title: "Surplus",
     description:
-      "A VSCode extension for managing tasks, tracking expenses, and monitoring investments without leaving your editor. Features intelligent alerts and seamless integrations to keep your finances and productivity in one place.",
-    tags: ["VSCode Extension", "TypeScript", "Finance", "Productivity"],
+      "A VSCode extension for managing tasks, tracking expenses, and monitoring investments,all without leaving your editor. Features intelligent alerts and seamless integrations.",
+    tags: ["VSCode Extension", "TypeScript", "Finance"],
     repoUrl: "https://github.com/PronabSarker06/Surplus",
     year: "2024",
   },
