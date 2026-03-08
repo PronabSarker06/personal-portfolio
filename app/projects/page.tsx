@@ -19,11 +19,11 @@ const projects: Project[] = [
     year: "2025",
   },
   {
-    title: "Project Beta",
+    title: "Surplus",
     description:
-      "An open-source CLI tool that automates development workflows. Supports multiple languages and integrates with popular CI/CD pipelines.",
-    tags: ["Rust", "CLI", "Open Source"],
-    repoUrl: "#",
+      "A VSCode extension for managing tasks, tracking expenses, and monitoring investments without leaving your editor. Features intelligent alerts and seamless integrations to keep your finances and productivity in one place.",
+    tags: ["VSCode Extension", "TypeScript", "Finance", "Productivity"],
+    repoUrl: "https://github.com/SaqAsh/Surplus",
     year: "2025",
   },
   {
