@@ -89,8 +89,8 @@ export function Hero() {
           ))}
         </FadeIn>
 
-        {/* Scroll indicator */}
-        <FadeIn delay={1.4} className="absolute bottom-12 left-1/2 -translate-x-1/2">
+        {/* Scroll indicator - hidden on mobile */}
+        <FadeIn delay={1.4} className="mt-16 hidden items-center justify-center sm:flex sm:mt-24">
           <motion.div
             animate={{ y: [0, 8, 0] }}
             transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
