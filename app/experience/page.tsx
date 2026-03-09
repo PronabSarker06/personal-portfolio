@@ -8,7 +8,7 @@ import {
   StaggerItem,
 } from "@/components/animations/stagger-children"
 import { motion } from "framer-motion"
-import { Briefcase, GraduationCap } from "lucide-react"
+import { Briefcase, GraduationCap, BookOpen } from "lucide-react"
 
 interface SkillCategory {
   title: string
@@ -21,6 +21,13 @@ interface ExperienceItem {
   period: string
   description: string
   tags: string[]
+}
+
+interface EducationItem {
+  degree: string
+  institution: string
+  period: string
+  description?: string
 }
 
 const skillCategories: SkillCategory[] = [
@@ -56,31 +63,32 @@ const skillCategories: SkillCategory[] = [
   },
 ]
 
+const education: EducationItem[] = [
+  {
+    degree: "Bachelor of Science in Computer Science",
+    institution: "University Name",
+    period: "2020 - 2024",
+    description: "Focused on software engineering, algorithms, and web development.",
+  },
+]
+
 const experience: ExperienceItem[] = [
   {
-    role: "Senior Developer",
-    company: "Company Name",
-    period: "2024 - Present",
+    role: "Access Control Administrator",
+    company: "Toronto Transit Commission",
+    period: "Sept 2025 - April 2026",
     description:
       "Leading frontend architecture and building scalable web applications. Collaborating with cross-functional teams to ship features that impact millions of users.",
-    tags: ["React", "TypeScript", "Node.js"],
+    tags: ["DRA", "Microsoft Azure", "CA Service Desk Manager", "Mainframe"],
   },
   {
-    role: "Full Stack Developer",
-    company: "Company Name",
-    period: "2022 - 2024",
+    role: "Website Developer",
+    company: "BrandEQ Group",
+    period: "Jun 2023 - Sept 2023",
     description:
       "Built and maintained multiple client-facing applications. Implemented CI/CD pipelines and reduced deployment time by 60%.",
-    tags: ["Next.js", "PostgreSQL", "AWS"],
-  },
-  {
-    role: "Junior Developer",
-    company: "Company Name",
-    period: "2020 - 2022",
-    description:
-      "Developed responsive web interfaces and contributed to the internal design system. Worked closely with designers to ensure pixel-perfect implementations.",
-    tags: ["React", "CSS", "JavaScript"],
-  },
+    tags: ["HTML/CSS", "JavaScript", "Figma", "Elementor"],
+  }
 ]
 
 function SkillPill({ skill }: { skill: string }) {
@@ -92,6 +100,36 @@ function SkillPill({ skill }: { skill: string }) {
     >
       {skill}
     </motion.span>
+  )
+}
+
+function EducationCard({ item }: { item: EducationItem }) {
+  return (
+    <div className="group relative flex gap-6">
+      {/* Timeline line */}
+      <div className="hidden flex-col items-center sm:flex">
+        <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border bg-secondary text-primary transition-colors group-hover:border-primary/50 group-hover:bg-primary/10">
+          <BookOpen size={16} />
+        </div>
+        <div className="w-px flex-1 bg-border" />
+      </div>
+
+      {/* Content */}
+      <div className="flex-1 pb-12">
+        <span className="text-xs font-mono text-primary tracking-wider uppercase">
+          {item.period}
+        </span>
+        <h3 className="mt-1 text-lg font-semibold text-foreground">
+          {item.degree}
+        </h3>
+        <p className="text-sm text-muted-foreground">{item.institution}</p>
+        {item.description && (
+          <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+            {item.description}
+          </p>
+        )}
+      </div>
+    </div>
   )
 }
 
@@ -177,6 +215,28 @@ export default function SkillsPage() {
             {experience.map((item) => (
               <StaggerItem key={item.period}>
                 <ExperienceCard item={item} />
+              </StaggerItem>
+            ))}
+          </StaggerChildren>
+        </section>
+
+        {/* Education */}
+        <section className="mb-24" aria-labelledby="education-heading">
+          <FadeIn>
+            <div className="mb-8 flex items-center gap-3">
+              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary/10">
+                <BookOpen size={16} className="text-primary" />
+              </div>
+              <h2 id="education-heading" className="text-xl font-semibold text-foreground">
+                Education
+              </h2>
+            </div>
+          </FadeIn>
+
+          <StaggerChildren staggerDelay={0.15}>
+            {education.map((item) => (
+              <StaggerItem key={item.period}>
+                <EducationCard item={item} />
               </StaggerItem>
             ))}
           </StaggerChildren>
