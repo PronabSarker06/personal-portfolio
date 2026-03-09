@@ -30,8 +30,8 @@ export function Navigation() {
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.6, ease: [0.33, 1, 0.68, 1] }}
         className={`fixed top-0 left-0 right-0 z-40 transition-all duration-500 ${isScrolled
-            ? "bg-background/80 backdrop-blur-xl border-b border-border"
-            : "bg-transparent"
+          ? "bg-background/80 backdrop-blur-xl border-b border-border"
+          : "bg-transparent"
           }`}
       >
         <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
@@ -67,8 +67,8 @@ export function Navigation() {
                   )}
                   <span
                     className={`relative z-10 ${pathname === item.href
-                        ? "text-foreground"
-                        : "text-muted-foreground hover:text-foreground"
+                      ? "text-foreground"
+                      : "text-muted-foreground hover:text-foreground"
                       }`}
                   >
                     {item.label}
@@ -117,8 +117,8 @@ export function Navigation() {
                     href={item.href}
                     onClick={() => setMobileOpen(false)}
                     className={`text-3xl font-light tracking-wide transition-colors ${pathname === item.href
-                        ? "text-primary"
-                        : "text-muted-foreground hover:text-foreground"
+                      ? "text-primary"
+                      : "text-muted-foreground hover:text-foreground"
                       }`}
                   >
                     {item.label}
