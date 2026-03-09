@@ -65,9 +65,9 @@ const skillCategories: SkillCategory[] = [
 
 const education: EducationItem[] = [
   {
-    degree: "Bachelor of Science in Computer Science",
-    institution: "University Name",
-    period: "2020 - 2024",
+    degree: "Bachelor of Computer Science Co-op",
+    institution: "University of Waterloo",
+    period: "Sept 2024 - Present",
     description: "Focused on software engineering, algorithms, and web development.",
   },
 ]
