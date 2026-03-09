@@ -30,15 +30,15 @@ function QuickLinks() {
           Explore
         </h2>
       </FadeIn>
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         {links.map((link, i) => (
-          <FadeIn key={link.title} delay={0.1 + i * 0.1}>
-            <Magnetic strength={0.05}>
+          <FadeIn key={link.title} delay={0.1 + i * 0.1} className="h-full">
+            <Magnetic strength={0.05} className="h-full">
               <Link
                 href={link.href}
-                className="group flex items-center justify-between rounded-xl border border-border bg-card p-6 transition-all hover:border-primary/30 hover:bg-card/80"
+                className="group flex h-full min-h-[100px] items-center justify-between rounded-xl border border-border bg-card p-6 transition-all hover:border-primary/30 hover:bg-card/80"
               >
-                <div>
+                <div className="flex-1">
                   <h3 className="text-lg font-semibold text-foreground">
                     {link.title}
                   </h3>
@@ -48,7 +48,7 @@ function QuickLinks() {
                 </div>
                 <ArrowRight
                   size={18}
-                  className="shrink-0 text-muted-foreground transition-all group-hover:translate-x-1 group-hover:text-primary"
+                  className="ml-4 shrink-0 text-muted-foreground transition-all group-hover:translate-x-1 group-hover:text-primary"
                 />
               </Link>
             </Magnetic>
