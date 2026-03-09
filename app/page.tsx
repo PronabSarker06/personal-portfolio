@@ -19,7 +19,7 @@ function QuickLinks() {
     {
       title: "Experience",
       description: "My professional journey and the technologies I work with",
-      href: "/skills",
+      href: "/experience",
     },
   ]
 

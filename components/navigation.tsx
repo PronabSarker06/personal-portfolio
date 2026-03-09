@@ -9,7 +9,7 @@ import { Menu, X } from "lucide-react"
 const navItems = [
   { label: "Home", href: "/" },
   { label: "Projects", href: "/projects" },
-  { label: "Experience", href: "/skills" },
+  { label: "Experience", href: "/experience" },
 ]
 
 export function Navigation() {
@@ -29,11 +29,10 @@ export function Navigation() {
         initial={{ y: -100, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.6, ease: [0.33, 1, 0.68, 1] }}
-        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-500 ${
-          isScrolled
+        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-500 ${isScrolled
             ? "bg-background/80 backdrop-blur-xl border-b border-border"
             : "bg-transparent"
-        }`}
+          }`}
       >
         <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
           <Link href="/" className="group relative">
@@ -67,11 +66,10 @@ export function Navigation() {
                     />
                   )}
                   <span
-                    className={`relative z-10 ${
-                      pathname === item.href
+                    className={`relative z-10 ${pathname === item.href
                         ? "text-foreground"
                         : "text-muted-foreground hover:text-foreground"
-                    }`}
+                      }`}
                   >
                     {item.label}
                   </span>
@@ -118,11 +116,10 @@ export function Navigation() {
                   <Link
                     href={item.href}
                     onClick={() => setMobileOpen(false)}
-                    className={`text-3xl font-light tracking-wide transition-colors ${
-                      pathname === item.href
+                    className={`text-3xl font-light tracking-wide transition-colors ${pathname === item.href
                         ? "text-primary"
                         : "text-muted-foreground hover:text-foreground"
-                    }`}
+                      }`}
                   >
                     {item.label}
                   </Link>
