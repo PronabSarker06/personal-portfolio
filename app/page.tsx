@@ -13,12 +13,12 @@ function QuickLinks() {
   const links = [
     {
       title: "Projects",
-      description: "View my selected work and open-source contributions",
+      description: "A closer look at the things I’ve built and contributed to",
       href: "/projects",
     },
     {
       title: "Skills",
-      description: "Technologies I use and my professional experience",
+      description: "The tools I use and the professional experience behind my work",
       href: "/skills",
     },
   ]

@@ -66,8 +66,7 @@ export function Hero() {
         {/* Description */}
         <FadeIn delay={0.9} className="mt-8 max-w-2xl">
           <p className="text-base leading-relaxed text-muted-foreground sm:text-lg">
-            I build polished software and web experiences. Passionate about
-            crafting elegant solutions with clean code and thoughtful design.
+            I build reliable software with a focus on clean code, solid fundamentals, and hands‑on experience from co‑op roles.
           </p>
         </FadeIn>
 
