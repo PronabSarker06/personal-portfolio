@@ -9,7 +9,7 @@ import { Menu, X } from "lucide-react"
 const navItems = [
   { label: "Home", href: "/" },
   { label: "Projects", href: "/projects" },
-  { label: "Skills", href: "/skills" },
+  { label: "Experience", href: "/skills" },
 ]
 
 export function Navigation() {

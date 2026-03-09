@@ -143,7 +143,7 @@ export default function SkillsPage() {
         <div className="mb-16">
           <FadeIn>
             <span className="text-sm font-mono text-primary tracking-wider uppercase">
-              Expertise
+              Background
             </span>
           </FadeIn>
           <TextReveal
@@ -151,17 +151,39 @@ export default function SkillsPage() {
             className="mt-3 text-4xl font-bold tracking-tight text-foreground sm:text-5xl"
             delay={0.1}
           >
-            Skills & Experience
+            Experience & Skills
           </TextReveal>
           <FadeIn delay={0.4}>
             <p className="mt-4 max-w-xl text-base leading-relaxed text-muted-foreground">
-              Technologies I work with and the journey that brought me here.
+              My professional journey and the technologies I work with.
             </p>
           </FadeIn>
         </div>
 
+        {/* Experience timeline */}
+        <section className="mb-24" aria-labelledby="experience-heading">
+          <FadeIn>
+            <div className="mb-8 flex items-center gap-3">
+              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary/10">
+                <Briefcase size={16} className="text-primary" />
+              </div>
+              <h2 id="experience-heading" className="text-xl font-semibold text-foreground">
+                Experience
+              </h2>
+            </div>
+          </FadeIn>
+
+          <StaggerChildren staggerDelay={0.15}>
+            {experience.map((item) => (
+              <StaggerItem key={item.period}>
+                <ExperienceCard item={item} />
+              </StaggerItem>
+            ))}
+          </StaggerChildren>
+        </section>
+
         {/* Skills grid */}
-        <section className="mb-24" aria-labelledby="skills-heading">
+        <section aria-labelledby="skills-heading">
           <FadeIn>
             <div className="mb-8 flex items-center gap-3">
               <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary/10">
@@ -189,28 +211,6 @@ export default function SkillsPage() {
                     ))}
                   </div>
                 </div>
-              </StaggerItem>
-            ))}
-          </StaggerChildren>
-        </section>
-
-        {/* Experience timeline */}
-        <section aria-labelledby="experience-heading">
-          <FadeIn>
-            <div className="mb-8 flex items-center gap-3">
-              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary/10">
-                <Briefcase size={16} className="text-primary" />
-              </div>
-              <h2 id="experience-heading" className="text-xl font-semibold text-foreground">
-                Experience
-              </h2>
-            </div>
-          </FadeIn>
-
-          <StaggerChildren staggerDelay={0.15}>
-            {experience.map((item) => (
-              <StaggerItem key={item.period}>
-                <ExperienceCard item={item} />
               </StaggerItem>
             ))}
           </StaggerChildren>

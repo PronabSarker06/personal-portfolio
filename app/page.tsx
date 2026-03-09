@@ -17,8 +17,8 @@ function QuickLinks() {
       href: "/projects",
     },
     {
-      title: "Skills",
-      description: "The tools I use and the professional experience behind my work",
+      title: "Experience",
+      description: "My professional journey and the technologies I work with",
       href: "/skills",
     },
   ]
