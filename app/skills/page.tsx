@@ -200,8 +200,8 @@ export default function SkillsPage() {
             staggerDelay={0.1}
           >
             {skillCategories.map((category) => (
-              <StaggerItem key={category.title}>
-                <div className="rounded-xl border border-border bg-card p-6">
+              <StaggerItem key={category.title} className="h-full">
+                <div className="h-full rounded-xl border border-border bg-card p-6">
                   <h3 className="mb-4 text-sm font-mono text-muted-foreground tracking-wider uppercase">
                     {category.title}
                   </h3>
