@@ -74,12 +74,12 @@ const education: EducationItem[] = [
 
 const experience: ExperienceItem[] = [
   {
-    role: "Access Control Administrator",
+    role: "Systems Analyst",
     company: "Toronto Transit Commission",
     period: "Sept 2025 - April 2026",
     description:
-      "Leading frontend architecture and building scalable web applications. Collaborating with cross-functional teams to ship features that impact millions of users.",
-    tags: ["DRA", "Microsoft Azure", "CA Service Desk Manager", "Mainframe"],
+      "Worked with multiple departments to integrate fast and reliable automations for internal systems.",
+    tags: ["Python", "Microsoft Azure", "CA Service Desk Manager", "Mainframe"],
   },
   {
     role: "Website Developer",
